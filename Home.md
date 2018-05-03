@@ -1,0 +1,1 @@
+# Bem-vindo à wiki RPGPlus2.0!
